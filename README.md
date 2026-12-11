@@ -2,7 +2,7 @@
 
 <img src="assets/portrait.svg" width="220" alt="B Aadarsh, dot-matrix portrait">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=B+Aadarsh;I+build+things+in+12+hours+flat;ML+%C2%B7+full-stack+%C2%B7+Android+%C2%B7+Roblox" alt="typing banner">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=B+Aadarsh;I+build+things+I%27d+love+to+use;ML+%C2%B7+full-stack+%C2%B7+Android" alt="typing banner">
 
 <a href="https://fitstrive.onrender.com"><img src="https://img.shields.io/badge/Site-0B2A33?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"></a>
 <a href="https://github.com/MassGethu?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white"></a>
